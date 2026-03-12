@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aswin Raj Codes — Follow Me</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(145deg, #0a0a0f 0%, #111118 50%, #0d0d14 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            font-family: 'Georgia', serif;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Background grid */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+            background-size: 40px 40px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .glow-orb-1 {
+            position: fixed;
+            top: 10%;
+            left: 15%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 107, 53, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .glow-orb-2 {
+            position: fixed;
+            bottom: 15%;
+            right: 10%;
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, rgba(0, 120, 212, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Header Card */
+        .header-card {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 40px 32px 32px;
+            margin-bottom: 16px;
+            text-align: center;
+            backdrop-filter: blur(20px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+        }
+
+        .avatar {
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ff6b35, #f7931e, #ff6b35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #fff;
+            font-family: monospace;
+            letter-spacing: 1px;
+            box-shadow: 0 0 40px rgba(255, 107, 53, 0.3), 0 0 80px rgba(255, 107, 53, 0.1);
+            border: 2px solid rgba(255, 107, 53, 0.4);
+        }
+
+        .profile-name {
+            font-size: 26px;
+            font-weight: normal;
+            color: #f0f0f0;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .profile-tagline {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.4);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-family: monospace;
+            margin-bottom: 24px;
+        }
+
+        .header-divider {
+            width: 48px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255, 107, 53, 0.6), transparent);
+            margin: 0 auto;
+        }
+
+        /* Section label */
+        .section-label {
+            padding: 0 4px 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-label span {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.25);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-family: monospace;
+            white-space: nowrap;
+        }
+
+        .section-line {
+            flex: 1;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        /* Link Cards */
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .link-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+        }
+
+        .link-card:hover {
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 255, 255, 0.12);
+            transform: translateX(4px);
+        }
+
+        .link-card .accent-line {
+            position: absolute;
+            left: 0;
+            top: 20%;
+            bottom: 20%;
+            width: 2px;
+            border-radius: 2px;
+            opacity: 0;
+            transition: opacity 0.25s ease;
+        }
+
+        .link-card:hover .accent-line {
+            opacity: 1;
+        }
+
+        /* Platform specific gradients */
+        .x-accent {
+            background: linear-gradient(135deg, #1a1a1a, #333333);
+        }
+
+        .github-accent {
+            background: linear-gradient(135deg, #0d1117, #161b22);
+        }
+
+        .devto-accent {
+            background: linear-gradient(135deg, #0a0a0a, #3d3d3d);
+        }
+
+        .web-accent {
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+        }
+
+        .email-accent {
+            background: linear-gradient(135deg, #0078d4, #00b4d8);
+        }
+
+        .icon-circle {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: box-shadow 0.25s ease;
+        }
+
+        .link-card:hover .icon-x {
+            box-shadow: 0 4px 20px rgba(255, 255, 255, 0.15);
+        }
+
+        .link-card:hover .icon-github {
+            box-shadow: 0 4px 20px rgba(46, 160, 67, 0.3);
+        }
+
+        .link-card:hover .icon-devto {
+            box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+        }
+
+        .link-card:hover .icon-web {
+            box-shadow: 0 4px 20px rgba(255, 107, 53, 0.4);
+        }
+
+        .link-card:hover .icon-email {
+            box-shadow: 0 4px 20px rgba(0, 120, 212, 0.4);
+        }
+
+        .link-text {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .link-platform {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.35);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-family: monospace;
+            margin-bottom: 3px;
+        }
+
+        .link-handle {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.7);
+            transition: color 0.25s ease;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .link-handle.mono {
+            font-family: monospace;
+            font-size: 13px;
+        }
+
+        .link-card:hover .link-handle {
+            color: #f0f0f0;
+        }
+
+        .link-actions {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .copy-btn {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 12px;
+            padding: 6px 10px;
+            cursor: pointer;
+            font-family: monospace;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .copy-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .copy-btn.copied {
+            background: rgba(46, 160, 67, 0.2);
+            border-color: rgba(46, 160, 67, 0.4);
+            color: #2ea043;
+        }
+
+        .arrow {
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255, 255, 255, 0.2);
+            font-size: 14px;
+            transition: all 0.25s ease;
+        }
+
+        .link-card:hover .arrow {
+            color: rgba(255, 255, 255, 0.8);
+            transform: translateX(2px);
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 28px;
+            text-align: center;
+            padding: 20px 0 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer p {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.18);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-family: monospace;
+        }
+
+        @media (max-width: 520px) {
+            .header-card {
+                padding: 32px 20px 24px;
+            }
+
+            .link-card {
+                padding: 14px 16px;
+            }
+
+            .link-handle.mono {
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="glow-orb-1"></div>
+    <div class="glow-orb-2"></div>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header-card">
+            <div class="avatar">AR</div>
+            <h1 class="profile-name">Aswin Raj Codes</h1>
+            <p class="profile-tagline">Android Developer · AI App Builder · Open Source</p>
+            <div class="header-divider"></div>
+        </div>
+
+        <!-- Section Label -->
+        <div class="section-label">
+            <span>Find me on</span>
+            <div class="section-line"></div>
+        </div>
+
+        <!-- Links -->
+        <div class="links">
+
+            <!-- X / Twitter -->
+            <a class="link-card" href="https://x.com/aswinrajcodes" target="_blank">
+                <div class="accent-line x-accent"></div>
+                <div class="icon-circle x-accent icon-x" style="color:#fff;">✕</div>
+                <div class="link-text">
+                    <div class="link-platform">X (Twitter)</div>
+                    <div class="link-handle">@aswinrajcodes</div>
+                </div>
+                <div class="link-actions">
+                    <button class="copy-btn"
+                        onclick="copyText(event, 'https://x.com/aswinrajcodes', this)">copy</button>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+
+            <!-- GitHub -->
+            <a class="link-card" href="https://github.com/aswinrajcodes" target="_blank">
+                <div class="accent-line github-accent"></div>
+                <div class="icon-circle github-accent icon-github" style="color:#2ea043; font-size:22px;">⌥</div>
+                <div class="link-text">
+                    <div class="link-platform">GitHub</div>
+                    <div class="link-handle">aswinrajcodes</div>
+                </div>
+                <div class="link-actions">
+                    <button class="copy-btn"
+                        onclick="copyText(event, 'https://github.com/aswinrajcodes', this)">copy</button>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+
+            <!-- dev.to -->
+            <a class="link-card" href="https://dev.to/aswincodes" target="_blank">
+                <div class="accent-line devto-accent"></div>
+                <div class="icon-circle devto-accent icon-devto" style="color:#fff; font-size:20px;">◈</div>
+                <div class="link-text">
+                    <div class="link-platform">dev.to</div>
+                    <div class="link-handle">aswincodes</div>
+                </div>
+                <div class="link-actions">
+                    <button class="copy-btn" onclick="copyText(event, 'https://dev.to/aswincodes', this)">copy</button>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+
+            <!-- Website -->
+            <a class="link-card" href="https://www.appmojito.com" target="_blank">
+                <div class="accent-line web-accent"></div>
+                <div class="icon-circle web-accent icon-web" style="color:#fff; font-size:20px;">◎</div>
+                <div class="link-text">
+                    <div class="link-platform">Website</div>
+                    <div class="link-handle mono">appmojito.com</div>
+                </div>
+                <div class="link-actions">
+                    <button class="copy-btn" onclick="copyText(event, 'https://www.appmojito.com', this)">copy</button>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+
+            <!-- Email -->
+            <a class="link-card" href="mailto:aswinrajcodes@outlook.com">
+                <div class="accent-line email-accent"></div>
+                <div class="icon-circle email-accent icon-email" style="color:#fff; font-size:16px;">✉</div>
+                <div class="link-text">
+                    <div class="link-platform">Email</div>
+                    <div class="link-handle mono">aswinrajcodes@outlook.com</div>
+                </div>
+                <div class="link-actions">
+                    <button class="copy-btn" onclick="copyText(event, 'aswinrajcodes@outlook.com', this)">copy</button>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>built with ♥ · aswin raj codes · 2026</p>
+        </div>
+
+    </div>
+
+    <script>
+        function copyText(event, text, btn) {
+            event.preventDefault();
+            event.stopPropagation();
+            navigator.clipboard.writeText(text).then(() => {
+                btn.textContent = '✓ copied';
+                btn.classList.add('copied');
+                setTimeout(() => {
+                    btn.textContent = 'copy';
+                    btn.classList.remove('copied');
+                }, 2000);
+            });
+        }
+    </script>
+
+</body>
+
+</html>
