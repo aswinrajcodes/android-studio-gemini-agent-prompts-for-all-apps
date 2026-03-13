@@ -1,0 +1,93 @@
+# Repository File Directory Report
+
+This report provides a detailed overview of all files in the repository: `android-studio-gemini-agent-prompts-for-all-apps`.
+
+## File List and Explanations
+
+1. **Alarm-Clock-android-application.md**
+   - **Explanation:** Comprehensive prompts for building "Luma," a production-ready Android alarm clock app. It includes features like circadian rhythm tracking, smart wake-up intervals, and a sleek Material Design 3 interface.
+   - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Alarm-Clock-android-application.md
+
+2. **bio.html**
+   - **Explanation:** A personal portfolio and bio page for Aswin Raj, highlighting skills in Android development, web technologies, and various projects.
+   - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/bio.html
+
+3. **Calculator-android-application.md**
+   - **Explanation:** Detailed prompts for creating "Quantum," a high-end calculator app. It features a glassmorphism UI and supports scientific calculations, graphing, and unit conversions.
+   - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Calculator-android-application.md
+
+4. **Camera-android-application.md**
+   - **Explanation:** Prompts for building "Lens," a professional-grade camera application. It includes manual focus/exposure controls, RAW support, AI-driven scene detection, and advanced video recording features.
+   - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Camera-android-application.md
+
+5. **Compass-android-application.md**
+   - **Explanation:** Prompts for "Horizon," a precision compass app. It integrates 3D orientation, topographic map overlays, and AR-based navigation markers for outdoor enthusiasts.
+   - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Compass-android-application.md
+
+6. **Contacts-android-application.md**
+   - **Explanation:** Prompts for "Unity," an advanced contact management system. It uses AI to provide relationship insights, merges duplicate contacts intelligently, and offers rich, modern contact profiles.
+   - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Contacts-android-application.md
+
+7. **E-Mail-android-application.md**
+   - **Explanation:** Prompts for "Aura," an AI-enhanced email client. It focuses on a calm user experience with smart inbox categorization, automated message summaries, and priority filtering.
+   - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/E-Mail-android-application.md
+
+8. **File-Manager_android-application.md**
+   - **Explanation:** Prompts for "Nexus," a feature-rich file manager. It includes cloud storage integration, a secure biometric vault for sensitive documents, and system cleaning utilities.
+   - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/File-Manager_android-application.md
+
+9. **Fm-Radio-android-application.md**
+   - **Explanation:** Prompts for "Waves," a modern FM radio application. It features real-time spectral visualization, a smart recording function for broadcasts, and station discovery tools.
+   - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Fm-Radio-android-application.md
+
+10. **Gallery-android-application.md**
+    - **Explanation:** Prompts for "Memoir," an AI-powered gallery app. It transforms simple photo storage into a story-driven experience, automatically grouping photos into meaningful "moments" and memories.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Gallery-android-application.md
+
+11. **Home-Launcher-android-application.md**
+    - **Explanation:** Prompts for "Orbit," a unique home screen launcher based on a solar system metaphor. It uses OpenGL for physics-based orbital animations and AI for context-aware app suggestions.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Home-Launcher-android-application.md
+
+12. **LICENSE**
+    - **Explanation:** The MIT License file, defining the terms under which the code and prompts in this repository can be used and distributed.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/LICENSE
+
+13. **Message-android-app.md**
+    - **Explanation:** Prompts for "Echo," a smart SMS/messaging app. It features emotional intelligence (mood detection), AI-generated conversation summaries, and contextual smart replies.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Message-android-app.md
+
+14. **Music-Player-android-application.md**
+    - **Explanation:** Prompts for "Pulse," a visually immersive music player. It uses the Visualizer API for beat-reactive backgrounds and Gemini for generating intelligent mood-based playlists.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Music-Player-android-application.md
+
+15. **Notes-android-application.md**
+    - **Explanation:** Phase-by-phase prompts for building a robust Notes app using Jetpack Compose. Includes rich text editing, Room-based search, biometric security, and widget support.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Notes-android-application.md
+
+16. **Password-Vault-android-application.md**
+    - **Explanation:** Prompts focusing on security for a Password Vault app. Covers SQLCipher encryption, secure key derivation, biometric authentication, and Android Autofill service integration.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Password-Vault-android-application.md
+
+17. **Phone-dialer-android-application.md**
+    - **Explanation:** Prompts for a production-ready Phone Dialer. It includes core telephony integration, call log management, contact synchronization, and a clean Material Design 3 UI.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Phone-dialer-android-application.md
+
+18. **README.md**
+    - **Explanation:** The main documentation for the repository, explaining its purpose as a collection of expert-level Android developer prompts for building apps with AI assistance.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/README.md
+
+19. **Sound-Recorder-android-application.md**
+    - **Explanation:** Structured prompts for a Sound Recorder app. It details recording engine implementation, real-time waveform UI in Compose, and persistent metadata management.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Sound-Recorder-android-application.md
+
+20. **Vault-android-application.md**
+    - **Explanation:** Prompts for building a comprehensive "Vault" app lock. It uses AccessibilityServices for app launch detection and includes intruder alerts, fake crash screens, and smart rules.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Vault-android-application.md
+
+21. **Video-Player-android-application.md**
+    - **Explanation:** Prompts for a high-performance Video Player based on ExoPlayer. Features include Picture-in-Picture (PiP) mode, gesture controls for brightness/volume, and subtitle management.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Video-Player-android-application.md
+
+22. **Weather-android-app.md**
+    - **Explanation:** Detailed prompts for a dynamic Weather app. It features Lottie animations for conditions, radar maps using RainViewer, air quality insights, and home screen widgets.
+    - **Link:** https://github.com/aswinrajcodes/android-studio-gemini-agent-prompts-for-all-apps/blob/main/Weather-android-app.md
